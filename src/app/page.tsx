@@ -40,7 +40,7 @@ export default function LandingPage() {
       ]}
       brandName="Dc Recargas e Informática"
       button={{
-        text: "WhatsApp",        href: "https://wa.me/5537991086767"}}
+        text: "WhatsApp",        href: "https://wa.me/37991086767"}}
     />
   </div>
 
@@ -70,7 +70,7 @@ export default function LandingPage() {
       ]}
       buttons={[
         {
-          text: "Falar no WhatsApp",          href: "https://wa.me/5537991086767"},
+          text: "Falar no WhatsApp",          href: "https://wa.me/37991086767"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/senior-manager-office-working-computer_1303-19013.jpg"
       mediaAnimation="slide-up"
@@ -184,7 +184,7 @@ export default function LandingPage() {
         {
           title: "Contato",          items: [
             {
-              label: "(37) 99108-6767",              href: "https://wa.me/5537991086767"},
+              label: "(37) 99108-6767",              href: "https://wa.me/37991086767"},
             {
               label: "Av. José João Rodrigues, 480",              href: "#"},
           ],
